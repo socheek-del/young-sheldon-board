@@ -14,6 +14,7 @@ social-dynamics simulation that reacts when you edit traits or backstories.
 - Implement it, run `./init.sh`, record evidence in `feature_list.json` (`evidence`, `testedAt`).
 - Append a session entry to `claude-progress.md` (done / broken / next).
 - Commit only when `./init.sh` passes.
+- Bump the ?v= tag in index.html (git short hash) before deploying, to bust browser caches.
 - **Always deploy** after changes: merge to `main` and push (GitHub Pages rebuilds), then verify the live URL.
 
 ## Layout & boundaries
