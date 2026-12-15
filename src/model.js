@@ -45,3 +45,33 @@ export function factions(chars, links) {
 }
 
 export { AX, clamp };
+
+// Tension per season: only characters active that season, plus plot-event shocks.
+export function seasonTension(data, seasons) {
+  return seasons.map((s) => {
+    const sub = {
+      characters: data.characters.filter((c) => c.seasons.includes(s.n)),
+      relationships: [],
+    };
+    const ids = new Set(sub.characters.map((c) => c.id));
+    sub.relationships = data.relationships.filter((r) => ids.has(r.a) && ids.has(r.b));
+    const base = computeDynamics(sub).householdTension;
+    const shock = s.events.reduce((t, e) => t + e.delta, 0);
+    return { n: s.n, tension: clamp(base + shock, 0, 1), base };
+  });
+}
+
+// Compare two dynamics results: changed links and faction membership changes.
+export function diffDynamics(canon, edited, threshold = 0.05) {
+  const key = (l) => l.a + '|' + l.b;
+  const em = Object.fromEntries(edited.links.map((l) => [key(l), l]));
+  const links = canon.links
+    .map((l) => ({ a: l.a, b: l.b, kind: l.kind, before: l.affinity, after: em[key(l)]?.affinity ?? l.affinity }))
+    .map((d) => ({ ...d, delta: d.after - d.before }))
+    .filter((d) => Math.abs(d.delta) >= threshold)
+    .sort((x, y) => Math.abs(y.delta) - Math.abs(x.delta));
+  const fid = (fs) => Object.fromEntries(fs.flatMap((f) => f.map((id) => [id, f.slice().sort().join(',')])));
+  const fc = fid(canon.factions), fe = fid(edited.factions);
+  const moved = Object.keys(fc).filter((id) => fc[id] !== fe[id]);
+  return { links, moved, tensionDelta: edited.householdTension - canon.householdTension };
+}

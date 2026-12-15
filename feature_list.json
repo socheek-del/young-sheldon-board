@@ -1,11 +1,74 @@
-{ "features": [
-  {"id":"F01","name":"Character dataset: all 2+ appearance characters with background, arc, role, MBTI axes, development notes, relationships","status":"done","evidence":"tests/data.test.js validates schema + relationship endpoints","testedAt":"2026-12-15"},
-  {"id":"F02","name":"Pure dynamics engine (compatibility, effective affinity, tension, factions, centrality)","status":"done","evidence":"tests/model.test.js","testedAt":"2026-12-15"},
-  {"id":"F03","name":"Detective case board: D3 force graph, index cards, red string colored by affinity, click to open dossier","status":"done","evidence":"manual: npm start, board renders, card click opens dossier","testedAt":"2026-12-15"},
-  {"id":"F04","name":"What-if lab: MBTI axis sliders, backstory flag toggles, relationship weight sliders; live recompute; localStorage; reset to canon","status":"todo","evidence":"","testedAt":""},
-  {"id":"F05","name":"Charts: affinity heat-map, MBTI distribution, centrality ranking","status":"todo","evidence":"","testedAt":""},
-  {"id":"F06","name":"Season timeline: per-season tension curve and key plot events pinned as evidence notes","status":"todo","evidence":"","testedAt":""},
-  {"id":"F07","name":"Storyline summary view: season-by-season case file narrative","status":"todo","evidence":"","testedAt":""},
-  {"id":"F08","name":"Diff view: canon vs. edited — which relationships/factions changed and why","status":"todo","evidence":"","testedAt":""},
-  {"id":"F09","name":"Expand dataset to minor recurring characters (teachers, church members, classmates)","status":"todo","evidence":"","testedAt":""}
-]}
+{
+ "features": [
+  {
+   "id": "F01",
+   "name": "Character dataset: all 2+ appearance characters with background, arc, role, MBTI axes, development notes, relationships",
+   "status": "done",
+   "evidence": "tests/data.test.js validates schema + relationship endpoints",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F02",
+   "name": "Pure dynamics engine (compatibility, effective affinity, tension, factions, centrality)",
+   "status": "done",
+   "evidence": "tests/model.test.js",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F03",
+   "name": "Detective case board: D3 force graph, index cards, red string colored by affinity, click to open dossier",
+   "status": "done",
+   "evidence": "manual: npm start, board renders, card click opens dossier",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F04",
+   "name": "What-if lab: MBTI axis sliders, backstory flag toggles, relationship weight sliders; live recompute; localStorage; reset to canon",
+   "status": "done",
+   "evidence": "Browser: Mary tf/jp sliders -> MBTI ISFJ\u2192ISTP, tension 30%\u219228%, effective affinities update live; localStorage persist + reset verified",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F05",
+   "name": "Charts: affinity heat-map, MBTI distribution, centrality ranking",
+   "status": "done",
+   "evidence": "Browser: Charts tab renders affinity matrix, influence bars, MBTI spread; updates on edit",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F06",
+   "name": "Season timeline: per-season tension curve and key plot events pinned as evidence notes",
+   "status": "done",
+   "evidence": "tests/timeline.test.js + browser: tension line (canon dashed vs edited) + event notes per season",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F07",
+   "name": "Storyline summary view: season-by-season case file narrative",
+   "status": "done",
+   "evidence": "Browser: Storyline tab shows 7 season case-file summaries with persons of interest",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F08",
+   "name": "Diff view: canon vs. edited \u2014 which relationships/factions changed and why",
+   "status": "done",
+   "evidence": "tests/timeline.test.js diff test + browser: What changed table with deltas and reasons",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F09",
+   "name": "Expand dataset to minor recurring characters (teachers, church members, classmates)",
+   "status": "done",
+   "evidence": "Added MacElroy, Gilford, Coach Wilkins, Veronica (22 chars, 51 relationships); tests/data.test.js passes",
+   "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F10",
+   "name": "Character images: actor portraits via Wikipedia REST thumbnails, initials fallback",
+   "status": "done",
+   "evidence": "Browser: 20/22 cards show portraits, Tam/Herschel fall back to initials",
+   "testedAt": "2026-12-15"
+  }
+ ]
+}

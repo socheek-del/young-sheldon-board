@@ -16,3 +16,23 @@ main{flex:1;display:flex;min-height:0}
 .tag{display:inline-block;background:#333b46;border-radius:3px;padding:1px 6px;margin:2px 3px 0 0;font-size:11px}
 .axis{display:grid;grid-template-columns:20px 1fr 20px;gap:6px;align-items:center;font-size:11px;color:var(--muted)}
 .bar{height:6px;background:#333b46;position:relative;border-radius:3px}.bar i{position:absolute;top:-2px;width:10px;height:10px;border-radius:50%;background:#d7dce2;transform:translateX(-50%)}
+nav{display:flex;gap:2px}nav button{background:none;border:0;color:var(--muted);font:500 12px var(--font);padding:6px 10px;border-radius:4px;cursor:pointer}
+nav button.on{background:#333b46;color:#e6e8eb}
+.view{display:none;flex:1;min-width:0}.view.on{display:flex}.view.scroll{overflow:auto;padding:20px 28px;flex-direction:column;gap:22px}
+.photo-bg{fill:#c7ccd3}.initials{fill:#5b6573;font-size:13px;font-weight:600}
+.edit{background:#20262e;border:1px solid #333b46;border-radius:6px;padding:10px 12px;margin-top:6px}
+.edit label{display:grid;grid-template-columns:30px 1fr 30px 40px;gap:6px;align-items:center;font-size:11px;color:var(--muted)}
+.edit input[type=range]{width:100%;accent-color:#a8434a}.flags label{display:inline-flex;gap:4px;margin:3px 10px 3px 0;font-size:12px;color:#d7dce2}
+.rel{display:grid;grid-template-columns:1fr 90px 40px;gap:6px;align-items:center;font-size:12px}.rel small{color:var(--muted)}
+.btn{background:#333b46;border:0;color:#d7dce2;padding:5px 10px;border-radius:4px;font:12px var(--font);cursor:pointer}
+.dossier img.hero{width:72px;height:72px;object-fit:cover;border-radius:4px;float:right;margin-left:10px;filter:grayscale(.3)}
+h2.vt{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 6px;font-weight:600}
+.chart text{fill:#aab2bd;font-size:10px}.chart .ax path,.chart .ax line{stroke:#444d59}
+.note{background:#e6e8eb;color:#1f242b;padding:8px 10px;border-radius:2px;font-size:12px;box-shadow:0 2px 6px #0006;max-width:220px;position:relative}
+.note:before{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:#a8434a}
+.season{display:grid;grid-template-columns:160px 1fr;gap:18px;border-top:1px solid #333b46;padding-top:16px}
+.season h3{margin:0;font-size:15px}.season .yr{color:var(--muted);font-size:12px}.season p{margin:0 0 8px;line-height:1.6;font-size:13px}
+.notes{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+table.diff{border-collapse:collapse;font-size:12px}table.diff td,table.diff th{padding:5px 12px;border-bottom:1px solid #333b46;text-align:left;font-variant-numeric:tabular-nums}
+.up{color:#7fae9c}.down{color:#c4646b}
+.view.scroll>*{flex-shrink:0}

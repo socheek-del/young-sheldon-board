@@ -1,157 +1,959 @@
 {
-  "flags": ["faith", "ambition", "insecurity", "rebellion", "intellect", "family_loyalty", "loneliness", "humor"],
-  "characters": [
-    {"id":"sheldon","name":"Sheldon Cooper","group":"Cooper family","seasons":[1,2,3,4,5,6,7],
-     "mbti":"INTJ","axes":{"ei":-0.9,"sn":0.8,"tf":-0.9,"jp":-0.9},"flags":["intellect","ambition","loneliness"],
-     "background":"A child prodigy born in 1980 in Medford, East Texas, into a working-class Baptist family that has no idea what to do with his genius.",
-     "arc":"Skips ahead to high school at nine, then college at eleven. Struggles with social rules, loses his beloved Pop-Pop, chases a grant with Dr. Sturgis and Linkletter, and is at Caltech when his father dies at the end of the series — the loss that shapes the adult he becomes.",
-     "role":"The gravitational center: nearly every conflict in the family orbits around accommodating, defending or resenting his needs.",
-     "development":"Introversion and rigid judging come from a world that feels chaotic and unpredictable; routines are his safety. Strong thinking preference is rewarded constantly by adults praising his intellect, while emotional skills get little practice. Meemaw and Mary slowly teach him empathy, which shows up as small shifts by season 7."},
-    {"id":"george_sr","name":"George Cooper Sr.","group":"Cooper family","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ISTP","axes":{"ei":-0.3,"sn":-0.7,"tf":-0.3,"jp":0.4},"flags":["family_loyalty","insecurity","humor"],
-     "background":"Former high school football star whose own dreams ended early; married Mary young after she became pregnant with Georgie.",
-     "arc":"Head football coach at Medford High, fighting to keep his job and his marriage. Struggles with drinking and drifting from Mary, comes close to an affair with Brenda, earns a shot at a better coaching job, and dies of a heart attack in season 7.",
-     "role":"The quiet load-bearing wall. Bridges Georgie and Missy, never understands Sheldon but quietly sacrifices for him.",
-     "development":"Practical, sensing approach came from a life of physical work and sports. Emotional withdrawal grew from feeling he could never measure up — to his own father, to Mary's faith, to Sheldon's mind."},
-    {"id":"mary","name":"Mary Cooper","group":"Cooper family","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ISFJ","axes":{"ei":-0.2,"sn":-0.6,"tf":0.8,"jp":-0.8},"flags":["faith","family_loyalty","insecurity"],
-     "background":"Devout Baptist and Meemaw's daughter. Her faith anchors her sense of order and morality.",
-     "arc":"Fiercely protects Sheldon, clashes with her mother, has a crisis of faith after a tragedy, works at the church under Pastor Jeff, and has to deal with Georgie and Mandy's surprise baby and George's death.",
-     "role":"Moral authority of the household; her rules generate a lot of the tension with George, Missy and Meemaw.",
-     "development":"Her caring, duty-driven traits were reinforced by her religious upbringing and by having a fragile, gifted child to protect. Her judging rigidity grows when she feels her family slipping out of her control."},
-    {"id":"georgie","name":"Georgie Cooper","group":"Cooper family","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ESTP","axes":{"ei":0.8,"sn":-0.8,"tf":-0.2,"jp":0.7},"flags":["ambition","insecurity","humor"],
-     "background":"The eldest child: overshadowed by Sheldon and squeezed into the role of the 'normal' one.",
-     "arc":"Drops out of school, finds a talent for sales at Herschel's tire shop, gets into business with Meemaw, has a baby (CeCe) with Mandy, and steps up as the man of the house when George dies.",
-     "role":"The hustler. Goes from an annoyed sibling to a responsible father, mirroring George's best qualities.",
-     "development":"Extraversion and risk-taking came from looking for attention outside a home centred on Sheldon. Selling becomes his version of Sheldon's genius — an identity of his own."},
-    {"id":"missy","name":"Missy Cooper","group":"Cooper family","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ESTP","axes":{"ei":0.7,"sn":-0.5,"tf":-0.1,"jp":0.8},"flags":["rebellion","insecurity","humor"],
-     "background":"Sheldon's twin — sharp, socially gifted, and easy to overlook.",
-     "arc":"The wisecracking kid who sees through everyone. Feeling invisible in season 6 she rebels (runs away, gets in trouble) and comes back around to her family.",
-     "role":"Truth-teller and emotional barometer; the closest thing Sheldon has to a translator for social cues.",
-     "development":"Her perceptiveness started as a survival skill for a forgotten twin; neglect turned her playfulness into rebellion as a teen."},
-    {"id":"meemaw","name":"Connie 'Meemaw' Tucker","group":"Cooper family","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ESTP","axes":{"ei":0.8,"sn":-0.5,"tf":-0.1,"jp":0.8},"flags":["humor","rebellion","family_loyalty"],
-     "background":"Mary's widowed mother who lives next door: independent and anything but grandmotherly.",
-     "arc":"Dates Dr. Sturgis, runs an illegal gambling den with Georgie, has a relationship with Dale Ballard, and ends up as the family's emotional backstop after George's death.",
-     "role":"The family's wild card and Sheldon's favourite person; a mediator who breaks Mary's rules.",
-     "development":"Losing her husband freed her to live by her own rules; a lifetime of practical toughness shows up as unfiltered honesty."},
-    {"id":"sturgis","name":"Dr. John Sturgis","group":"Academia","seasons":[1,2,3,4,5,6,7],
-     "mbti":"INFP","axes":{"ei":-0.6,"sn":0.8,"tf":0.4,"jp":0.6},"flags":["intellect","loneliness","insecurity"],
-     "background":"An eccentric East Texas Tech physics professor with a history of mental illness.",
-     "arc":"Becomes Sheldon's first true mentor, falls for Meemaw, has a breakdown and recovers, and works with Linkletter on Sheldon's research.",
-     "role":"Mirror for Sheldon's possible future: brilliant, gentle, isolated.",
-     "development":"Whimsy and introversion grew out of years of academic isolation; his fragility makes him empathetic toward Sheldon."},
-    {"id":"linkletter","name":"Dr. Grant Linkletter","group":"Academia","seasons":[3,4,5,6,7],
-     "mbti":"ENTJ","axes":{"ei":0.4,"sn":0.6,"tf":-0.8,"jp":-0.5},"flags":["intellect","ambition"],
-     "background":"A pompous, ambitious professor who was Sturgis' academic rival.",
-     "arc":"Starts by competing with Sturgis for Sheldon, then grudgingly co-advises him and slowly softens.",
-     "role":"Ambition and status in academia — he pushes Sheldon toward a career.",
-     "development":"A career built on competition made him guarded and arrogant; spending time with Sheldon exposes his softer side."},
-    {"id":"mandy","name":"Mandy McAllister","group":"Extended","seasons":[5,6,7],
-     "mbti":"ENFP","axes":{"ei":0.5,"sn":0.2,"tf":0.4,"jp":0.6},"flags":["insecurity","humor","ambition"],
-     "background":"A weather presenter who is older than Georgie and was going nowhere when they met.",
-     "arc":"A fling with Georgie leads to an unplanned pregnancy; she moves in with the Coopers, keeps putting off marriage, and builds a family with him.",
-     "role":"Brings in an outsider's view; tests the Cooper family's capacity to adapt and accept.",
-     "development":"Her fear of commitment came from her own failed marriage and from feeling judged; motherhood gradually makes her steadier."},
-    {"id":"pastor_jeff","name":"Pastor Jeff Difford","group":"Church","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ESFJ","axes":{"ei":0.6,"sn":-0.4,"tf":0.5,"jp":-0.5},"flags":["faith","insecurity"],
-     "background":"Medford's Baptist pastor; preoccupied with his image.",
-     "arc":"Frequently argues with Sheldon about faith, hires Mary at the church, and trades jabs with George.",
-     "role":"Represents the church's authority — and its human pettiness.",
-     "development":"His need for approval comes from his position in a small community, where his reputation is his job."},
-    {"id":"brenda","name":"Brenda Sparks","group":"Neighbours","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ESTP","axes":{"ei":0.6,"sn":-0.6,"tf":-0.2,"jp":0.6},"flags":["rebellion","loneliness"],
-     "background":"The Coopers' neighbour, mother of Billy, stuck in an unhappy marriage.",
-     "arc":"Feuds with Mary, works at the bar where she grows close to George, and nearly starts an affair with him before pulling back.",
-     "role":"The temptation and fault line in George and Mary's marriage.",
-     "development":"Her bluntness is armour built up by an unhappy marriage and a life of limited options."},
-    {"id":"billy","name":"Billy Sparks","group":"Neighbours","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ESFP","axes":{"ei":0.6,"sn":-0.8,"tf":0.4,"jp":0.8},"flags":["humor","insecurity"],
-     "background":"Brenda's son: dim but good-hearted.",
-     "arc":"Goes from Sheldon's childhood tormentor to Missy's first boyfriend to a loyal friend of the family.",
-     "role":"Comic relief; shows the Cooper kids' world outside the home.",
-     "development":"Simplicity and warmth from a household that never expected much of him."},
-    {"id":"tam","name":"Tam Nguyen","group":"School","seasons":[1,2,3,4],
-     "mbti":"ISFP","axes":{"ei":-0.3,"sn":-0.4,"tf":0.4,"jp":0.5},"flags":["family_loyalty","loneliness"],
-     "background":"A Vietnamese immigrant kid and Sheldon's first friend at Medford High.",
-     "arc":"Patiently befriends Sheldon and then moves away, leaving him to deal with the loss of a friend.",
-     "role":"Sheldon's first lesson in friendship.",
-     "development":"Patience and adaptability came from having to fit into a new country."},
-    {"id":"paige","name":"Paige Swanson","group":"Academia","seasons":[1,2,3,4,5,6],
-     "mbti":"ENTJ","axes":{"ei":0.4,"sn":0.7,"tf":-0.6,"jp":-0.3},"flags":["intellect","ambition","rebellion","loneliness"],
-     "background":"Another child prodigy, pushed hard by her parents.",
-     "arc":"Sheldon's intellectual rival who falls apart as a teen after her parents divorce, rebels, and resurfaces with a new outlook.",
-     "role":"A cautionary twin of Sheldon: genius without his family's support.",
-     "development":"Her competitive drive is a product of her parents' expectations; their divorce turns it into self-destruction."},
-    {"id":"dale","name":"Dale Ballard","group":"Extended","seasons":[3,4,5,6,7],
-     "mbti":"ESTJ","axes":{"ei":0.5,"sn":-0.7,"tf":-0.5,"jp":-0.6},"flags":["humor","family_loyalty"],
-     "background":"Gruff owner of a sporting-goods store and a widower.",
-     "arc":"Starts dating Meemaw after she is involved in a fender-bender with him, breaks up and reconciles with her several times, and becomes part of the family.",
-     "role":"The stubborn counterweight to Meemaw; a source of old-school grounding.",
-     "development":"Decades of running a small business made him blunt, structured and practical."},
-    {"id":"herschel","name":"Herschel Sparks","group":"Neighbours","seasons":[1,2,3,4,5,6,7],
-     "mbti":"ISTJ","axes":{"ei":-0.4,"sn":-0.6,"tf":-0.3,"jp":-0.3},"flags":["loneliness"],
-     "background":"Brenda's husband and the owner of the tire store.",
-     "arc":"Gives Georgie his first sales job; his marriage to Brenda stays cool.",
-     "role":"Georgie's first employer and a picture of quiet, stagnant marriage.",
-     "development":"Passive and routine-bound after years of the same work."},
-    {"id":"peg","name":"Peg","group":"Church","seasons":[2,3,4,5,6,7],
-     "mbti":"ESFJ","axes":{"ei":0.6,"sn":-0.5,"tf":0.5,"jp":-0.6},"flags":["faith"],
-     "background":"A member of Mary's church social circle.",
-     "arc":"One of the church ladies who move through Mary's life and gossip.",
-     "role":"The voice of the church community's judgment.",
-     "development":"Her social life is built around church norms."},
-    {"id":"petersen","name":"Principal Petersen","group":"School","seasons":[1,2,3,4],
-     "mbti":"ISTJ","axes":{"ei":-0.2,"sn":-0.5,"tf":-0.2,"jp":-0.7},"flags":["insecurity"],
-     "background":"Principal of Medford High, entirely unprepared for a nine-year-old genius.",
-     "arc":"Tries to manage Sheldon (and George) with rules and memos, often unsuccessfully.",
-     "role":"An institution trying to fit Sheldon into a box.",
-     "development":"A career in bureaucracy made him cautious and rule-bound."}
-  ],
-  "relationships": [
-    {"a":"sheldon","b":"meemaw","kind":"family","base":0.9},
-    {"a":"sheldon","b":"mary","kind":"family","base":0.8},
-    {"a":"sheldon","b":"george_sr","kind":"family","base":0.3},
-    {"a":"sheldon","b":"missy","kind":"family","base":0.4},
-    {"a":"sheldon","b":"georgie","kind":"family","base":-0.2},
-    {"a":"sheldon","b":"sturgis","kind":"mentor","base":0.8},
-    {"a":"sheldon","b":"linkletter","kind":"mentor","base":0.3},
-    {"a":"sheldon","b":"paige","kind":"rival","base":-0.3},
-    {"a":"sheldon","b":"tam","kind":"friend","base":0.7},
-    {"a":"sheldon","b":"pastor_jeff","kind":"rival","base":-0.4},
-    {"a":"sheldon","b":"billy","kind":"rival","base":-0.3},
-    {"a":"sheldon","b":"petersen","kind":"rival","base":-0.2},
-    {"a":"george_sr","b":"mary","kind":"romance","base":0.4},
-    {"a":"george_sr","b":"georgie","kind":"family","base":0.5},
-    {"a":"george_sr","b":"missy","kind":"family","base":0.7},
-    {"a":"george_sr","b":"meemaw","kind":"family","base":0.4},
-    {"a":"george_sr","b":"brenda","kind":"romance","base":0.3},
-    {"a":"george_sr","b":"pastor_jeff","kind":"rival","base":-0.4},
-    {"a":"george_sr","b":"petersen","kind":"rival","base":-0.1},
-    {"a":"mary","b":"meemaw","kind":"family","base":0.1},
-    {"a":"mary","b":"missy","kind":"family","base":0.2},
-    {"a":"mary","b":"georgie","kind":"family","base":0.5},
-    {"a":"mary","b":"pastor_jeff","kind":"friend","base":0.6},
-    {"a":"mary","b":"brenda","kind":"rival","base":-0.7},
-    {"a":"mary","b":"mandy","kind":"family","base":-0.1},
-    {"a":"mary","b":"peg","kind":"friend","base":0.3},
-    {"a":"georgie","b":"mandy","kind":"romance","base":0.7},
-    {"a":"georgie","b":"meemaw","kind":"friend","base":0.6},
-    {"a":"georgie","b":"herschel","kind":"mentor","base":0.4},
-    {"a":"georgie","b":"missy","kind":"family","base":0.4},
-    {"a":"missy","b":"meemaw","kind":"family","base":0.6},
-    {"a":"missy","b":"billy","kind":"romance","base":0.3},
-    {"a":"missy","b":"paige","kind":"friend","base":0.3},
-    {"a":"meemaw","b":"sturgis","kind":"romance","base":0.4},
-    {"a":"meemaw","b":"dale","kind":"romance","base":0.6},
-    {"a":"sturgis","b":"linkletter","kind":"rival","base":-0.2},
-    {"a":"sturgis","b":"dale","kind":"rival","base":-0.3},
-    {"a":"brenda","b":"billy","kind":"family","base":0.5},
-    {"a":"brenda","b":"herschel","kind":"romance","base":-0.2},
-    {"a":"billy","b":"herschel","kind":"family","base":0.4},
-    {"a":"pastor_jeff","b":"peg","kind":"friend","base":0.4},
-    {"a":"pastor_jeff","b":"brenda","kind":"rival","base":-0.2}
-  ]
+ "flags": [
+  "faith",
+  "ambition",
+  "insecurity",
+  "rebellion",
+  "intellect",
+  "family_loyalty",
+  "loneliness",
+  "humor"
+ ],
+ "characters": [
+  {
+   "id": "sheldon",
+   "name": "Sheldon Cooper",
+   "group": "Cooper family",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "INTJ",
+   "axes": {
+    "ei": -0.9,
+    "sn": 0.8,
+    "tf": -0.9,
+    "jp": -0.9
+   },
+   "flags": [
+    "intellect",
+    "ambition",
+    "loneliness"
+   ],
+   "background": "A child prodigy born in 1980 in Medford, East Texas, into a working-class Baptist family that has no idea what to do with his genius.",
+   "arc": "Skips ahead to high school at nine, then college at eleven. Struggles with social rules, loses his beloved Pop-Pop, chases a grant with Dr. Sturgis and Linkletter, and is at Caltech when his father dies at the end of the series — the loss that shapes the adult he becomes.",
+   "role": "The gravitational center: nearly every conflict in the family orbits around accommodating, defending or resenting his needs.",
+   "development": "Introversion and rigid judging come from a world that feels chaotic and unpredictable; routines are his safety. Strong thinking preference is rewarded constantly by adults praising his intellect, while emotional skills get little practice. Meemaw and Mary slowly teach him empathy, which shows up as small shifts by season 7.",
+   "actorWiki": "Iain_Armitage"
+  },
+  {
+   "id": "george_sr",
+   "name": "George Cooper Sr.",
+   "group": "Cooper family",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ISTP",
+   "axes": {
+    "ei": -0.3,
+    "sn": -0.7,
+    "tf": -0.3,
+    "jp": 0.4
+   },
+   "flags": [
+    "family_loyalty",
+    "insecurity",
+    "humor"
+   ],
+   "background": "Former high school football star whose own dreams ended early; married Mary young after she became pregnant with Georgie.",
+   "arc": "Head football coach at Medford High, fighting to keep his job and his marriage. Struggles with drinking and drifting from Mary, comes close to an affair with Brenda, earns a shot at a better coaching job, and dies of a heart attack in season 7.",
+   "role": "The quiet load-bearing wall. Bridges Georgie and Missy, never understands Sheldon but quietly sacrifices for him.",
+   "development": "Practical, sensing approach came from a life of physical work and sports. Emotional withdrawal grew from feeling he could never measure up — to his own father, to Mary's faith, to Sheldon's mind.",
+   "actorWiki": "Lance_Barber"
+  },
+  {
+   "id": "mary",
+   "name": "Mary Cooper",
+   "group": "Cooper family",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ISFJ",
+   "axes": {
+    "ei": -0.2,
+    "sn": -0.6,
+    "tf": 0.8,
+    "jp": -0.8
+   },
+   "flags": [
+    "faith",
+    "family_loyalty",
+    "insecurity"
+   ],
+   "background": "Devout Baptist and Meemaw's daughter. Her faith anchors her sense of order and morality.",
+   "arc": "Fiercely protects Sheldon, clashes with her mother, has a crisis of faith after a tragedy, works at the church under Pastor Jeff, and has to deal with Georgie and Mandy's surprise baby and George's death.",
+   "role": "Moral authority of the household; her rules generate a lot of the tension with George, Missy and Meemaw.",
+   "development": "Her caring, duty-driven traits were reinforced by her religious upbringing and by having a fragile, gifted child to protect. Her judging rigidity grows when she feels her family slipping out of her control.",
+   "actorWiki": "Zoe_Perry"
+  },
+  {
+   "id": "georgie",
+   "name": "Georgie Cooper",
+   "group": "Cooper family",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESTP",
+   "axes": {
+    "ei": 0.8,
+    "sn": -0.8,
+    "tf": -0.2,
+    "jp": 0.7
+   },
+   "flags": [
+    "ambition",
+    "insecurity",
+    "humor"
+   ],
+   "background": "The eldest child: overshadowed by Sheldon and squeezed into the role of the 'normal' one.",
+   "arc": "Drops out of school, finds a talent for sales at Herschel's tire shop, gets into business with Meemaw, has a baby (CeCe) with Mandy, and steps up as the man of the house when George dies.",
+   "role": "The hustler. Goes from an annoyed sibling to a responsible father, mirroring George's best qualities.",
+   "development": "Extraversion and risk-taking came from looking for attention outside a home centred on Sheldon. Selling becomes his version of Sheldon's genius — an identity of his own.",
+   "actorWiki": "Montana_Jordan"
+  },
+  {
+   "id": "missy",
+   "name": "Missy Cooper",
+   "group": "Cooper family",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESTP",
+   "axes": {
+    "ei": 0.7,
+    "sn": -0.5,
+    "tf": -0.1,
+    "jp": 0.8
+   },
+   "flags": [
+    "rebellion",
+    "insecurity",
+    "humor"
+   ],
+   "background": "Sheldon's twin — sharp, socially gifted, and easy to overlook.",
+   "arc": "The wisecracking kid who sees through everyone. Feeling invisible in season 6 she rebels (runs away, gets in trouble) and comes back around to her family.",
+   "role": "Truth-teller and emotional barometer; the closest thing Sheldon has to a translator for social cues.",
+   "development": "Her perceptiveness started as a survival skill for a forgotten twin; neglect turned her playfulness into rebellion as a teen.",
+   "actorWiki": "Raegan_Revord"
+  },
+  {
+   "id": "meemaw",
+   "name": "Connie 'Meemaw' Tucker",
+   "group": "Cooper family",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESTP",
+   "axes": {
+    "ei": 0.8,
+    "sn": -0.5,
+    "tf": -0.1,
+    "jp": 0.8
+   },
+   "flags": [
+    "humor",
+    "rebellion",
+    "family_loyalty"
+   ],
+   "background": "Mary's widowed mother who lives next door: independent and anything but grandmotherly.",
+   "arc": "Dates Dr. Sturgis, runs an illegal gambling den with Georgie, has a relationship with Dale Ballard, and ends up as the family's emotional backstop after George's death.",
+   "role": "The family's wild card and Sheldon's favourite person; a mediator who breaks Mary's rules.",
+   "development": "Losing her husband freed her to live by her own rules; a lifetime of practical toughness shows up as unfiltered honesty.",
+   "actorWiki": "Annie_Potts"
+  },
+  {
+   "id": "sturgis",
+   "name": "Dr. John Sturgis",
+   "group": "Academia",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "INFP",
+   "axes": {
+    "ei": -0.6,
+    "sn": 0.8,
+    "tf": 0.4,
+    "jp": 0.6
+   },
+   "flags": [
+    "intellect",
+    "loneliness",
+    "insecurity"
+   ],
+   "background": "An eccentric East Texas Tech physics professor with a history of mental illness.",
+   "arc": "Becomes Sheldon's first true mentor, falls for Meemaw, has a breakdown and recovers, and works with Linkletter on Sheldon's research.",
+   "role": "Mirror for Sheldon's possible future: brilliant, gentle, isolated.",
+   "development": "Whimsy and introversion grew out of years of academic isolation; his fragility makes him empathetic toward Sheldon.",
+   "actorWiki": "Wallace_Shawn"
+  },
+  {
+   "id": "linkletter",
+   "name": "Dr. Grant Linkletter",
+   "group": "Academia",
+   "seasons": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ENTJ",
+   "axes": {
+    "ei": 0.4,
+    "sn": 0.6,
+    "tf": -0.8,
+    "jp": -0.5
+   },
+   "flags": [
+    "intellect",
+    "ambition"
+   ],
+   "background": "A pompous, ambitious professor who was Sturgis' academic rival.",
+   "arc": "Starts by competing with Sturgis for Sheldon, then grudgingly co-advises him and slowly softens.",
+   "role": "Ambition and status in academia — he pushes Sheldon toward a career.",
+   "development": "A career built on competition made him guarded and arrogant; spending time with Sheldon exposes his softer side.",
+   "actorWiki": "Ed_Begley_Jr."
+  },
+  {
+   "id": "mandy",
+   "name": "Mandy McAllister",
+   "group": "Extended",
+   "seasons": [
+    5,
+    6,
+    7
+   ],
+   "mbti": "ENFP",
+   "axes": {
+    "ei": 0.5,
+    "sn": 0.2,
+    "tf": 0.4,
+    "jp": 0.6
+   },
+   "flags": [
+    "insecurity",
+    "humor",
+    "ambition"
+   ],
+   "background": "A weather presenter who is older than Georgie and was going nowhere when they met.",
+   "arc": "A fling with Georgie leads to an unplanned pregnancy; she moves in with the Coopers, keeps putting off marriage, and builds a family with him.",
+   "role": "Brings in an outsider's view; tests the Cooper family's capacity to adapt and accept.",
+   "development": "Her fear of commitment came from her own failed marriage and from feeling judged; motherhood gradually makes her steadier.",
+   "actorWiki": "Emily_Osment"
+  },
+  {
+   "id": "pastor_jeff",
+   "name": "Pastor Jeff Difford",
+   "group": "Church",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESFJ",
+   "axes": {
+    "ei": 0.6,
+    "sn": -0.4,
+    "tf": 0.5,
+    "jp": -0.5
+   },
+   "flags": [
+    "faith",
+    "insecurity"
+   ],
+   "background": "Medford's Baptist pastor; preoccupied with his image.",
+   "arc": "Frequently argues with Sheldon about faith, hires Mary at the church, and trades jabs with George.",
+   "role": "Represents the church's authority — and its human pettiness.",
+   "development": "His need for approval comes from his position in a small community, where his reputation is his job.",
+   "actorWiki": "Matt_Hobby"
+  },
+  {
+   "id": "brenda",
+   "name": "Brenda Sparks",
+   "group": "Neighbours",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESTP",
+   "axes": {
+    "ei": 0.6,
+    "sn": -0.6,
+    "tf": -0.2,
+    "jp": 0.6
+   },
+   "flags": [
+    "rebellion",
+    "loneliness"
+   ],
+   "background": "The Coopers' neighbour, mother of Billy, stuck in an unhappy marriage.",
+   "arc": "Feuds with Mary, works at the bar where she grows close to George, and nearly starts an affair with him before pulling back.",
+   "role": "The temptation and fault line in George and Mary's marriage.",
+   "development": "Her bluntness is armour built up by an unhappy marriage and a life of limited options.",
+   "actorWiki": "Melissa_Peterman"
+  },
+  {
+   "id": "billy",
+   "name": "Billy Sparks",
+   "group": "Neighbours",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESFP",
+   "axes": {
+    "ei": 0.6,
+    "sn": -0.8,
+    "tf": 0.4,
+    "jp": 0.8
+   },
+   "flags": [
+    "humor",
+    "insecurity"
+   ],
+   "background": "Brenda's son: dim but good-hearted.",
+   "arc": "Goes from Sheldon's childhood tormentor to Missy's first boyfriend to a loyal friend of the family.",
+   "role": "Comic relief; shows the Cooper kids' world outside the home.",
+   "development": "Simplicity and warmth from a household that never expected much of him.",
+   "actorWiki": "Wyatt_McClure"
+  },
+  {
+   "id": "tam",
+   "name": "Tam Nguyen",
+   "group": "School",
+   "seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "mbti": "ISFP",
+   "axes": {
+    "ei": -0.3,
+    "sn": -0.4,
+    "tf": 0.4,
+    "jp": 0.5
+   },
+   "flags": [
+    "family_loyalty",
+    "loneliness"
+   ],
+   "background": "A Vietnamese immigrant kid and Sheldon's first friend at Medford High.",
+   "arc": "Patiently befriends Sheldon and then moves away, leaving him to deal with the loss of a friend.",
+   "role": "Sheldon's first lesson in friendship.",
+   "development": "Patience and adaptability came from having to fit into a new country.",
+   "actorWiki": null
+  },
+  {
+   "id": "paige",
+   "name": "Paige Swanson",
+   "group": "Academia",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mbti": "ENTJ",
+   "axes": {
+    "ei": 0.4,
+    "sn": 0.7,
+    "tf": -0.6,
+    "jp": -0.3
+   },
+   "flags": [
+    "intellect",
+    "ambition",
+    "rebellion",
+    "loneliness"
+   ],
+   "background": "Another child prodigy, pushed hard by her parents.",
+   "arc": "Sheldon's intellectual rival who falls apart as a teen after her parents divorce, rebels, and resurfaces with a new outlook.",
+   "role": "A cautionary twin of Sheldon: genius without his family's support.",
+   "development": "Her competitive drive is a product of her parents' expectations; their divorce turns it into self-destruction.",
+   "actorWiki": "McKenna_Grace"
+  },
+  {
+   "id": "dale",
+   "name": "Dale Ballard",
+   "group": "Extended",
+   "seasons": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESTJ",
+   "axes": {
+    "ei": 0.5,
+    "sn": -0.7,
+    "tf": -0.5,
+    "jp": -0.6
+   },
+   "flags": [
+    "humor",
+    "family_loyalty"
+   ],
+   "background": "Gruff owner of a sporting-goods store and a widower.",
+   "arc": "Starts dating Meemaw after she is involved in a fender-bender with him, breaks up and reconciles with her several times, and becomes part of the family.",
+   "role": "The stubborn counterweight to Meemaw; a source of old-school grounding.",
+   "development": "Decades of running a small business made him blunt, structured and practical.",
+   "actorWiki": "Craig_T._Nelson"
+  },
+  {
+   "id": "herschel",
+   "name": "Herschel Sparks",
+   "group": "Neighbours",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ISTJ",
+   "axes": {
+    "ei": -0.4,
+    "sn": -0.6,
+    "tf": -0.3,
+    "jp": -0.3
+   },
+   "flags": [
+    "loneliness"
+   ],
+   "background": "Brenda's husband and the owner of the tire store.",
+   "arc": "Gives Georgie his first sales job; his marriage to Brenda stays cool.",
+   "role": "Georgie's first employer and a picture of quiet, stagnant marriage.",
+   "development": "Passive and routine-bound after years of the same work.",
+   "actorWiki": null
+  },
+  {
+   "id": "peg",
+   "name": "Peg",
+   "group": "Church",
+   "seasons": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ESFJ",
+   "axes": {
+    "ei": 0.6,
+    "sn": -0.5,
+    "tf": 0.5,
+    "jp": -0.6
+   },
+   "flags": [
+    "faith"
+   ],
+   "background": "A member of Mary's church social circle.",
+   "arc": "One of the church ladies who move through Mary's life and gossip.",
+   "role": "The voice of the church community's judgment.",
+   "development": "Her social life is built around church norms.",
+   "actorWiki": "Nancy_Linehan_Charles"
+  },
+  {
+   "id": "petersen",
+   "name": "Principal Petersen",
+   "group": "School",
+   "seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "mbti": "ISTJ",
+   "axes": {
+    "ei": -0.2,
+    "sn": -0.5,
+    "tf": -0.2,
+    "jp": -0.7
+   },
+   "flags": [
+    "insecurity"
+   ],
+   "background": "Principal of Medford High, entirely unprepared for a nine-year-old genius.",
+   "arc": "Tries to manage Sheldon (and George) with rules and memos, often unsuccessfully.",
+   "role": "An institution trying to fit Sheldon into a box.",
+   "development": "A career in bureaucracy made him cautious and rule-bound.",
+   "actorWiki": "Brian_Stepanek"
+  },
+  {
+   "id": "macelroy",
+   "name": "Victoria MacElroy",
+   "group": "School",
+   "seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "mbti": "ISTJ",
+   "axes": {
+    "ei": -0.3,
+    "sn": -0.5,
+    "tf": -0.4,
+    "jp": -0.6
+   },
+   "flags": [
+    "loneliness",
+    "intellect"
+   ],
+   "actorWiki": "Valerie_Mahaffey",
+   "background": "A weary veteran English teacher at Medford High.",
+   "arc": "Is exasperated by Sheldon from his first day and spends years trying (and failing) to out-argue him in class.",
+   "role": "The school establishment's tired, sardonic voice.",
+   "development": "Decades of teaching in a small town turned idealism into dry pragmatism."
+  },
+  {
+   "id": "gilford",
+   "name": "Mr. Gilford",
+   "group": "School",
+   "seasons": [
+    1,
+    2
+   ],
+   "mbti": "ENFP",
+   "axes": {
+    "ei": 0.7,
+    "sn": 0.6,
+    "tf": 0.5,
+    "jp": 0.6
+   },
+   "flags": [
+    "humor",
+    "insecurity"
+   ],
+   "actorWiki": "Jason_Alexander",
+   "background": "Medford High's theatrical drama teacher.",
+   "arc": "Clashes with Sheldon over the logic of acting and tries to coax him into self-expression.",
+   "role": "Shows Sheldon a world where feelings matter more than facts.",
+   "development": "Frustrated performer whose flair fills a small stage."
+  },
+  {
+   "id": "wilkins",
+   "name": "Coach Wilkins",
+   "group": "School",
+   "seasons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "mbti": "ESTJ",
+   "axes": {
+    "ei": 0.6,
+    "sn": -0.7,
+    "tf": -0.6,
+    "jp": -0.5
+   },
+   "flags": [
+    "humor",
+    "family_loyalty"
+   ],
+   "actorWiki": "Rex_Linn",
+   "background": "George's gruff assistant coach and friend.",
+   "arc": "Backs George through job fights and the bar years; a constant presence in the locker-room scenes.",
+   "role": "George's ally outside the house.",
+   "development": "A lifetime in football made him blunt and loyal."
+  },
+  {
+   "id": "veronica",
+   "name": "Veronica Duncan",
+   "group": "School",
+   "seasons": [
+    3,
+    4
+   ],
+   "mbti": "ISFJ",
+   "axes": {
+    "ei": -0.4,
+    "sn": -0.4,
+    "tf": 0.6,
+    "jp": -0.5
+   },
+   "flags": [
+    "faith",
+    "insecurity"
+   ],
+   "actorWiki": "Isabel_May",
+   "background": "A girl from Medford High who turns to the church after a rough patch.",
+   "arc": "Joins Mary's Bible study, lives with the Coopers for a while, and becomes Georgie's girlfriend before they part.",
+   "role": "Draws Georgie toward church and tests Mary's ideals of charity.",
+   "development": "Her faith is a fresh start after earlier mistakes."
+  }
+ ],
+ "relationships": [
+  {
+   "a": "sheldon",
+   "b": "meemaw",
+   "kind": "family",
+   "base": 0.9
+  },
+  {
+   "a": "sheldon",
+   "b": "mary",
+   "kind": "family",
+   "base": 0.8
+  },
+  {
+   "a": "sheldon",
+   "b": "george_sr",
+   "kind": "family",
+   "base": 0.3
+  },
+  {
+   "a": "sheldon",
+   "b": "missy",
+   "kind": "family",
+   "base": 0.4
+  },
+  {
+   "a": "sheldon",
+   "b": "georgie",
+   "kind": "family",
+   "base": -0.2
+  },
+  {
+   "a": "sheldon",
+   "b": "sturgis",
+   "kind": "mentor",
+   "base": 0.8
+  },
+  {
+   "a": "sheldon",
+   "b": "linkletter",
+   "kind": "mentor",
+   "base": 0.3
+  },
+  {
+   "a": "sheldon",
+   "b": "paige",
+   "kind": "rival",
+   "base": -0.3
+  },
+  {
+   "a": "sheldon",
+   "b": "tam",
+   "kind": "friend",
+   "base": 0.7
+  },
+  {
+   "a": "sheldon",
+   "b": "pastor_jeff",
+   "kind": "rival",
+   "base": -0.4
+  },
+  {
+   "a": "sheldon",
+   "b": "billy",
+   "kind": "rival",
+   "base": -0.3
+  },
+  {
+   "a": "sheldon",
+   "b": "petersen",
+   "kind": "rival",
+   "base": -0.2
+  },
+  {
+   "a": "george_sr",
+   "b": "mary",
+   "kind": "romance",
+   "base": 0.4
+  },
+  {
+   "a": "george_sr",
+   "b": "georgie",
+   "kind": "family",
+   "base": 0.5
+  },
+  {
+   "a": "george_sr",
+   "b": "missy",
+   "kind": "family",
+   "base": 0.7
+  },
+  {
+   "a": "george_sr",
+   "b": "meemaw",
+   "kind": "family",
+   "base": 0.4
+  },
+  {
+   "a": "george_sr",
+   "b": "brenda",
+   "kind": "romance",
+   "base": 0.3
+  },
+  {
+   "a": "george_sr",
+   "b": "pastor_jeff",
+   "kind": "rival",
+   "base": -0.4
+  },
+  {
+   "a": "george_sr",
+   "b": "petersen",
+   "kind": "rival",
+   "base": -0.1
+  },
+  {
+   "a": "mary",
+   "b": "meemaw",
+   "kind": "family",
+   "base": 0.1
+  },
+  {
+   "a": "mary",
+   "b": "missy",
+   "kind": "family",
+   "base": 0.2
+  },
+  {
+   "a": "mary",
+   "b": "georgie",
+   "kind": "family",
+   "base": 0.5
+  },
+  {
+   "a": "mary",
+   "b": "pastor_jeff",
+   "kind": "friend",
+   "base": 0.6
+  },
+  {
+   "a": "mary",
+   "b": "brenda",
+   "kind": "rival",
+   "base": -0.7
+  },
+  {
+   "a": "mary",
+   "b": "mandy",
+   "kind": "family",
+   "base": -0.1
+  },
+  {
+   "a": "mary",
+   "b": "peg",
+   "kind": "friend",
+   "base": 0.3
+  },
+  {
+   "a": "georgie",
+   "b": "mandy",
+   "kind": "romance",
+   "base": 0.7
+  },
+  {
+   "a": "georgie",
+   "b": "meemaw",
+   "kind": "friend",
+   "base": 0.6
+  },
+  {
+   "a": "georgie",
+   "b": "herschel",
+   "kind": "mentor",
+   "base": 0.4
+  },
+  {
+   "a": "georgie",
+   "b": "missy",
+   "kind": "family",
+   "base": 0.4
+  },
+  {
+   "a": "missy",
+   "b": "meemaw",
+   "kind": "family",
+   "base": 0.6
+  },
+  {
+   "a": "missy",
+   "b": "billy",
+   "kind": "romance",
+   "base": 0.3
+  },
+  {
+   "a": "missy",
+   "b": "paige",
+   "kind": "friend",
+   "base": 0.3
+  },
+  {
+   "a": "meemaw",
+   "b": "sturgis",
+   "kind": "romance",
+   "base": 0.4
+  },
+  {
+   "a": "meemaw",
+   "b": "dale",
+   "kind": "romance",
+   "base": 0.6
+  },
+  {
+   "a": "sturgis",
+   "b": "linkletter",
+   "kind": "rival",
+   "base": -0.2
+  },
+  {
+   "a": "sturgis",
+   "b": "dale",
+   "kind": "rival",
+   "base": -0.3
+  },
+  {
+   "a": "brenda",
+   "b": "billy",
+   "kind": "family",
+   "base": 0.5
+  },
+  {
+   "a": "brenda",
+   "b": "herschel",
+   "kind": "romance",
+   "base": -0.2
+  },
+  {
+   "a": "billy",
+   "b": "herschel",
+   "kind": "family",
+   "base": 0.4
+  },
+  {
+   "a": "pastor_jeff",
+   "b": "peg",
+   "kind": "friend",
+   "base": 0.4
+  },
+  {
+   "a": "pastor_jeff",
+   "b": "brenda",
+   "kind": "rival",
+   "base": -0.2
+  },
+  {
+   "a": "macelroy",
+   "b": "sheldon",
+   "kind": "rival",
+   "base": -0.3
+  },
+  {
+   "a": "macelroy",
+   "b": "petersen",
+   "kind": "friend",
+   "base": 0.3
+  },
+  {
+   "a": "gilford",
+   "b": "sheldon",
+   "kind": "mentor",
+   "base": 0.1
+  },
+  {
+   "a": "gilford",
+   "b": "petersen",
+   "kind": "friend",
+   "base": 0.2
+  },
+  {
+   "a": "wilkins",
+   "b": "george_sr",
+   "kind": "friend",
+   "base": 0.7
+  },
+  {
+   "a": "wilkins",
+   "b": "petersen",
+   "kind": "friend",
+   "base": 0.1
+  },
+  {
+   "a": "veronica",
+   "b": "georgie",
+   "kind": "romance",
+   "base": 0.5
+  },
+  {
+   "a": "veronica",
+   "b": "mary",
+   "kind": "friend",
+   "base": 0.6
+  },
+  {
+   "a": "veronica",
+   "b": "missy",
+   "kind": "rival",
+   "base": -0.2
+  }
+ ]
 }

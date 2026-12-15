@@ -1,10 +1,21 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Young Sheldon — Case Board</title><link rel="stylesheet" href="src/style.css"></head>
+<title>Young Sheldon — Case Board</title><link rel="icon" href="data:,"><link rel="stylesheet" href="src/style.css"></head>
 <body>
 <header><h1>CASE FILE № 1980 — <span>Medford, TX</span></h1>
+  <nav id="tabs">
+    <button data-v="board" class="on">Board</button><button data-v="charts">Charts</button>
+    <button data-v="timeline">Timeline</button><button data-v="story">Storyline</button><button data-v="diff">What changed</button>
+  </nav>
   <div id="metrics"></div></header>
-<main><svg id="board"></svg><aside id="panel"><p class="hint">Click a suspect card to open their dossier.</p></aside></main>
+<main>
+  <section id="v-board" class="view on"><svg id="board"></svg></section>
+  <section id="v-charts" class="view scroll"></section>
+  <section id="v-timeline" class="view scroll"></section>
+  <section id="v-story" class="view scroll"></section>
+  <section id="v-diff" class="view scroll"></section>
+  <aside id="panel"><p class="hint">Click a suspect card to open their dossier and edit their traits.</p></aside>
+</main>
 <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
-<script type="module" src="src/board.js"></script>
+<script type="module" src="src/app.js"></script>
 </body></html>
