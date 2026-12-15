@@ -16,15 +16,17 @@ export function initBoard(select) {
   linkG = zoomG.append('g'); nodeG = zoomG.append('g');
   const { clientWidth: W, clientHeight: H } = svg.node();
   nodes = store.data.characters.map((c) => ({ id: c.id }));
-  sim = d3.forceSimulation(nodes).force('charge', d3.forceManyBody().strength(-900))
-    .force('center', d3.forceCenter(W / 2, H / 2)).force('collide', d3.forceCollide(72))
-    .force('x', d3.forceX(W / 2).strength(0.04)).force('y', d3.forceY(H / 2).strength(0.06));
+  [1500, 3500, 6000].forEach((t) => setTimeout(() => { if (!fitted) fit(); }, t));
+  svg.on('wheel.userzoom mousedown.userzoom', () => { fitted = true; });
+  sim = d3.forceSimulation(nodes).force('charge', d3.forceManyBody().strength(-1400))
+    .force('center', d3.forceCenter(W / 2, H / 2)).force('collide', d3.forceCollide(78).strength(1).iterations(3))
+    .force('x', d3.forceX(W / 2).strength(0.03)).force('y', d3.forceY(H / 2).strength(0.05));
 }
 
 export function renderBoard(dyn, { reheat = 0.3 } = {}) {
   const byId = Object.fromEntries(store.data.characters.map((c) => [c.id, c]));
   const links = dyn.links.map((l) => ({ ...l, source: l.a, target: l.b }));
-  sim.force('link', d3.forceLink(links).id((d) => d.id).distance((l) => 200 - 90 * l.affinity).strength(0.5));
+  sim.force('link', d3.forceLink(links).id((d) => d.id).distance((l) => 200 - 90 * l.affinity).strength(0.12));
   const ls = linkG.selectAll('path').data(links, (l) => l.a + l.b).join('path').attr('class', 'link')
     .attr('stroke', (l) => color(l.affinity)).attr('stroke-width', (l) => 1 + 3.5 * Math.abs(l.affinity))
     .attr('stroke-opacity', 0.85).attr('stroke-dasharray', (l) => (l.kind === 'rival' ? '5 4' : null));
@@ -60,13 +62,15 @@ export function renderBoard(dyn, { reheat = 0.3 } = {}) {
     ls.attr('d', (l) => `M${l.source.x},${l.source.y} Q${(l.source.x + l.target.x) / 2},${(l.source.y + l.target.y) / 2 + 22} ${l.target.x},${l.target.y}`);
     ns.attr('transform', (d) => `translate(${d.x},${d.y}) rotate(${(d.id.charCodeAt(0) % 5) - 2})`);
   });
-  sim.on('end', () => { if (!fitted) { fitted = true; fit(); } });
+  sim.on('end', () => { if (!fitted) { fit(); fitted = true; } });
   sim.alpha(Math.max(sim.alpha(), reheat)).restart();
 }
 
 export function fit() {
   const { clientWidth: W, clientHeight: H } = svgSel.node();
   const [x0, x1] = d3.extent(nodes, (d) => d.x), [y0, y1] = d3.extent(nodes, (d) => d.y);
+  if (!W || !H) return;
   const k = Math.min(2, 0.9 / Math.max((x1 - x0 + 160) / W, (y1 - y0 + 90) / H));
-  svgSel.transition().duration(600).call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
+  if (!isFinite(k)) return;
+  svgSel.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2));
 }

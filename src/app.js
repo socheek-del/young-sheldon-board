@@ -1,7 +1,7 @@
 import { computeDynamics } from './model.js';
 import { store, load, onChange, charById } from './store.js';
 import { loadImages } from './images.js';
-import { initBoard, renderBoard } from './board.js';
+import { initBoard, renderBoard, fit } from './board.js';
 import { renderDossier, refreshDossier } from './panel.js';
 import { renderCharts } from './charts.js';
 import { renderTimeline, renderStory, renderDiff } from './views.js';
@@ -31,3 +31,4 @@ initBoard(select);
 onChange(() => update());
 update({ reheat: 1 });
 loadImages(store.data.characters).then(() => { update({ reheat: 0 }); if (store.selected) renderDossier(); });
+document.getElementById('fitbtn').addEventListener('click', () => fit());

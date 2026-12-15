@@ -69,6 +69,13 @@
    "status": "done",
    "evidence": "Browser: 20/22 cards show portraits, Tam/Herschel fall back to initials",
    "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F11",
+   "name": "Full cast pass from Wikipedia: McAllisters, Swansons, Pastor Rob, Officer Robin, teachers, librarian, ETTU president; fix actor/name errors",
+   "status": "done",
+   "evidence": "39 characters / 90 relationships; tests pass; browser check",
+   "testedAt": "2026-12-15"
   }
  ]
 }

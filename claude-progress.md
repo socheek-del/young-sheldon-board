@@ -13,3 +13,11 @@ Read this at session start; append before handoff.
 - Broken/unverified: character text was written from memory and may contain inaccuracies (MacElroy, Peg, Herschel details).
   Portraits depend on Wikipedia being reachable; Tam & Herschel have no actor page set.
 - Next ideas: fact-check pass on data; episode-level evidence; export board as PNG.
+
+## Session 3 — 2026-12-15
+- Done: F11 full-cast pass sourced from Wikipedia's character list. Fixed errors: Petersen = Rex Linn, Wilkins = Doc Farrow,
+  drama teacher is Gene Lundy (was "Mr. Gilford"), Herschel = Billy Gardell, Peg = church secretary, Brenda works at bowling alley.
+  Added McAllisters (Jim, Audrey, Connor, CeeCee), Swansons (Linda, Barry, Erica), Pastor Rob, Officer Robin, Ingram, Givens,
+  librarian Hutchins, President Hagemeyer, June, Jana, Marcus, Bobbi. 39 chars / 90 relationships.
+- Board: stronger collision, repeated auto-fit + Fit button.
+- Unverified: "corrupt officer" not found in sources read; Octavia Spencer / Bill Fagerbakke roles only seen in summarized text, not added.

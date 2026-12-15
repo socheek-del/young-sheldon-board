@@ -1,9 +1,242 @@
-{ "seasons": [
- {"n":1,"years":"1989–90","title":"The Nine-Year-Old in High School","summary":"Sheldon starts at Medford High alongside his brother Georgie. The family adjusts to his demands, he makes his first friend in Tam, and he meets Dr. Sturgis, who becomes his first real mentor. Meemaw is his ally against a world that doesn't understand him.","events":[{"who":["sheldon","georgie"],"what":"Sheldon starts high school in Georgie's grade","delta":0.15},{"who":["sheldon","tam"],"what":"First friendship with Tam","delta":-0.05},{"who":["sheldon","sturgis"],"what":"Meets Dr. Sturgis","delta":-0.05},{"who":["meemaw","sturgis"],"what":"Meemaw and Sturgis start dating","delta":0}]},
- {"n":2,"years":"1990–91","title":"Faith, Science and a Grant","summary":"Sheldon edges toward college-level work, Pop-Pop's memory looms, and Sturgis's fragile mental health becomes a worry. Mary's faith collides with Sheldon's science, Missy pushes for attention, and Georgie begins working at the tire shop.","events":[{"who":["sturgis"],"what":"Sturgis suffers a breakdown","delta":0.05},{"who":["georgie","herschel"],"what":"Georgie starts selling tires","delta":-0.05},{"who":["sheldon","paige"],"what":"Paige arrives as a rival prodigy","delta":0.05}]},
- {"n":3,"years":"1991–92","title":"Strained Marriage","summary":"George and Mary's marriage frays. Meemaw starts seeing Dale, Linkletter competes for Sheldon's attention, and Veronica joins the household. A tornado and a gambling den both shake the family.","events":[{"who":["george_sr","mary"],"what":"George and Mary drift apart","delta":0.2},{"who":["meemaw","dale"],"what":"Meemaw meets Dale","delta":-0.05},{"who":["georgie","veronica"],"what":"Georgie falls for Veronica","delta":0}]},
- {"n":4,"years":"1992–93","title":"College","summary":"Sheldon graduates high school and starts at East Texas Tech. Georgie works with Meemaw on the side, Missy becomes a teenager, and Paige's life begins to unravel.","events":[{"who":["sheldon"],"what":"Sheldon graduates and enters college","delta":-0.05},{"who":["paige"],"what":"Paige's parents divorce","delta":0.05},{"who":["meemaw","georgie"],"what":"Meemaw and Georgie's illegal business","delta":0.1}]},
- {"n":5,"years":"1993–94","title":"Mandy","summary":"Georgie gets involved with Mandy, who is older than him, and she becomes pregnant. Meemaw's gambling den causes trouble with the law. George is in contention for a college coaching job.","events":[{"who":["georgie","mandy"],"what":"Mandy is pregnant","delta":0.25},{"who":["george_sr","brenda"],"what":"George grows close to Brenda","delta":0.2}]},
- {"n":6,"years":"1994–95","title":"Missy Breaks Away","summary":"Georgie and Mandy's baby is born. Feeling overlooked, Missy rebels and runs away. Mary's faith wavers and the family struggles to keep up with everyone's needs.","events":[{"who":["missy","mary"],"what":"Missy runs away","delta":0.2},{"who":["georgie","mandy"],"what":"CeCe is born","delta":-0.1}]},
- {"n":7,"years":"1995–96","title":"Goodbye, Medford","summary":"Sheldon prepares to leave for Caltech. George is offered a new coaching job — and then dies of a heart attack. The family grieves, and Sheldon leaves for California carrying both the loss and the people who shaped him.","events":[{"who":["george_sr"],"what":"George dies","delta":0.6},{"who":["sheldon"],"what":"Sheldon leaves for Caltech","delta":-0.1}]}
-]}
+{
+ "seasons": [
+  {
+   "n": 1,
+   "years": "1989\u201390",
+   "title": "The Nine-Year-Old in High School",
+   "summary": "Sheldon starts at Medford High alongside his brother Georgie. The family adjusts to his demands, he makes his first friend in Tam, and he meets Dr. Sturgis, who becomes his first real mentor. Meemaw is his ally against a world that doesn't understand him.",
+   "events": [
+    {
+     "who": [
+      "sheldon",
+      "georgie"
+     ],
+     "what": "Sheldon starts high school in Georgie's grade",
+     "delta": 0.15
+    },
+    {
+     "who": [
+      "sheldon",
+      "tam"
+     ],
+     "what": "First friendship with Tam",
+     "delta": -0.05
+    },
+    {
+     "who": [
+      "sheldon",
+      "sturgis"
+     ],
+     "what": "Meets Dr. Sturgis",
+     "delta": -0.05
+    },
+    {
+     "who": [
+      "meemaw",
+      "sturgis"
+     ],
+     "what": "Meemaw and Sturgis start dating",
+     "delta": 0
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "years": "1990\u201391",
+   "title": "Faith, Science and a Grant",
+   "summary": "Sheldon edges toward college-level work, Pop-Pop's memory looms, and Sturgis's fragile mental health becomes a worry. Mary's faith collides with Sheldon's science, Missy pushes for attention, and Georgie begins working at the tire shop.",
+   "events": [
+    {
+     "who": [
+      "sturgis"
+     ],
+     "what": "Sturgis suffers a breakdown",
+     "delta": 0.05
+    },
+    {
+     "who": [
+      "georgie",
+      "herschel"
+     ],
+     "what": "Georgie starts selling tires",
+     "delta": -0.05
+    },
+    {
+     "who": [
+      "sheldon",
+      "paige"
+     ],
+     "what": "Paige arrives as a rival prodigy",
+     "delta": 0.05
+    },
+    {
+     "who": [
+      "pastor_jeff",
+      "robin"
+     ],
+     "what": "Pastor Jeff meets Officer Robin",
+     "delta": 0
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "years": "1991\u201392",
+   "title": "Strained Marriage",
+   "summary": "George and Mary's marriage frays. Meemaw starts seeing Dale, Linkletter competes for Sheldon's attention, and Veronica joins the household. A tornado and a gambling den both shake the family.",
+   "events": [
+    {
+     "who": [
+      "george_sr",
+      "mary"
+     ],
+     "what": "George and Mary drift apart",
+     "delta": 0.2
+    },
+    {
+     "who": [
+      "meemaw",
+      "dale"
+     ],
+     "what": "Meemaw meets Dale",
+     "delta": -0.05
+    },
+    {
+     "who": [
+      "georgie",
+      "veronica"
+     ],
+     "what": "Georgie falls for Veronica",
+     "delta": 0
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "years": "1992\u201393",
+   "title": "College",
+   "summary": "Sheldon graduates high school and starts at East Texas Tech. Georgie works with Meemaw on the side, Missy becomes a teenager, and Paige's life begins to unravel.",
+   "events": [
+    {
+     "who": [
+      "sheldon"
+     ],
+     "what": "Sheldon graduates and enters college",
+     "delta": -0.05
+    },
+    {
+     "who": [
+      "paige"
+     ],
+     "what": "Paige's parents divorce",
+     "delta": 0.05
+    },
+    {
+     "who": [
+      "meemaw",
+      "georgie"
+     ],
+     "what": "Meemaw and Georgie's illegal business",
+     "delta": 0.1
+    },
+    {
+     "who": [
+      "brenda",
+      "herschel"
+     ],
+     "what": "Brenda and Herschel divorce",
+     "delta": 0.05
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "years": "1993\u201394",
+   "title": "Mandy",
+   "summary": "Georgie gets involved with Mandy, who is older than him, and she becomes pregnant. Meemaw's gambling den causes trouble with the law. George is in contention for a college coaching job.",
+   "events": [
+    {
+     "who": [
+      "georgie",
+      "mandy"
+     ],
+     "what": "Mandy is pregnant",
+     "delta": 0.25
+    },
+    {
+     "who": [
+      "george_sr",
+      "brenda"
+     ],
+     "what": "George grows close to Brenda",
+     "delta": 0.2
+    },
+    {
+     "who": [
+      "pastor_rob",
+      "mary",
+      "george_sr"
+     ],
+     "what": "Pastor Rob and Mary grow close",
+     "delta": 0.15
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "years": "1994\u201395",
+   "title": "Missy Breaks Away",
+   "summary": "Georgie and Mandy's baby CeeCee is born, and Mandy's parents Jim and Audrey become part of the family \u2014 Audrey clashing with Mary. Feeling overlooked, Missy runs away with Paige. Mary's closeness with Pastor Rob strains her marriage.",
+   "events": [
+    {
+     "who": [
+      "missy",
+      "paige",
+      "mary"
+     ],
+     "what": "Missy runs away with Paige",
+     "delta": 0.2
+    },
+    {
+     "who": [
+      "georgie",
+      "mandy"
+     ],
+     "what": "CeCe is born",
+     "delta": -0.1
+    },
+    {
+     "who": [
+      "audrey",
+      "jim",
+      "mary"
+     ],
+     "what": "The McAllisters enter the family",
+     "delta": 0.1
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "years": "1995\u201396",
+   "title": "Goodbye, Medford",
+   "summary": "Sheldon prepares to leave for Caltech. George is offered a new coaching job \u2014 and then dies of a heart attack. The family grieves, and Sheldon leaves for California carrying both the loss and the people who shaped him.",
+   "events": [
+    {
+     "who": [
+      "george_sr"
+     ],
+     "what": "George dies",
+     "delta": 0.6
+    },
+    {
+     "who": [
+      "sheldon"
+     ],
+     "what": "Sheldon leaves for Caltech",
+     "delta": -0.1
+    }
+   ]
+  }
+ ]
+}

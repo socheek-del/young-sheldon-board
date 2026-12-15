@@ -129,7 +129,7 @@
     "humor"
    ],
    "background": "The eldest child: overshadowed by Sheldon and squeezed into the role of the 'normal' one.",
-   "arc": "Drops out of school, finds a talent for sales at Herschel's tire shop, gets into business with Meemaw, has a baby (CeCe) with Mandy, and steps up as the man of the house when George dies.",
+   "arc": "Drops out of school, finds a talent for sales at Herschel's garage, works with Dale and runs side businesses with Meemaw, has a baby (CeeCee) with Mandy, works for and later takes over her father Jim's tire shop, and steps up as the man of the house when George dies.",
    "role": "The hustler. Goes from an annoyed sibling to a responsible father, mirroring George's best qualities.",
    "development": "Extraversion and risk-taking came from looking for attention outside a home centred on Sheldon. Selling becomes his version of Sheldon's genius — an identity of his own.",
    "actorWiki": "Montana_Jordan"
@@ -160,7 +160,7 @@
     "humor"
    ],
    "background": "Sheldon's twin — sharp, socially gifted, and easy to overlook.",
-   "arc": "The wisecracking kid who sees through everyone. Feeling invisible in season 6 she rebels (runs away, gets in trouble) and comes back around to her family.",
+   "arc": "The wisecracking kid who sees through everyone. Feeling invisible in season 6 she rebels, runs away with Paige, and comes back around to her family.",
    "role": "Truth-teller and emotional barometer; the closest thing Sheldon has to a translator for social cues.",
    "development": "Her perceptiveness started as a survival skill for a forgotten twin; neglect turned her playfulness into rebellion as a teen.",
    "actorWiki": "Raegan_Revord"
@@ -232,6 +232,7 @@
    "name": "Dr. Grant Linkletter",
    "group": "Academia",
    "seasons": [
+    2,
     3,
     4,
     5,
@@ -307,7 +308,7 @@
     "insecurity"
    ],
    "background": "Medford's Baptist pastor; preoccupied with his image.",
-   "arc": "Frequently argues with Sheldon about faith, hires Mary at the church, and trades jabs with George.",
+   "arc": "Spars with Sheldon about faith, hires Mary at the church, trades jabs with George, marries Officer Robin, and hires the younger Pastor Rob — who grows too close to Mary.",
    "role": "Represents the church's authority — and its human pettiness.",
    "development": "His need for approval comes from his position in a small community, where his reputation is his job.",
    "actorWiki": "Matt_Hobby"
@@ -336,8 +337,8 @@
     "rebellion",
     "loneliness"
    ],
-   "background": "The Coopers' neighbour, mother of Billy, stuck in an unhappy marriage.",
-   "arc": "Feuds with Mary, works at the bar where she grows close to George, and nearly starts an affair with him before pulling back.",
+   "background": "The Coopers' neighbour, mother of Billy and Bobbi, works at the bowling alley; stuck in an unhappy marriage.",
+   "arc": "Feuds with Mary for years, grows close to George at the bowling alley bar, nearly starts an affair with him, then divorces Herschel and eventually becomes Mary's friend.",
    "role": "The temptation and fault line in George and Mary's marriage.",
    "development": "Her bluntness is armour built up by an unhappy marriage and a life of limited options.",
    "actorWiki": "Melissa_Peterman"
@@ -380,7 +381,8 @@
     1,
     2,
     3,
-    4
+    4,
+    7
    ],
    "mbti": "ISFP",
    "axes": {
@@ -404,7 +406,6 @@
    "name": "Paige Swanson",
    "group": "Academia",
    "seasons": [
-    1,
     2,
     3,
     4,
@@ -466,10 +467,7 @@
     1,
     2,
     3,
-    4,
-    5,
-    6,
-    7
+    4
    ],
    "mbti": "ISTJ",
    "axes": {
@@ -481,22 +479,22 @@
    "flags": [
     "loneliness"
    ],
-   "background": "Brenda's husband and the owner of the tire store.",
-   "arc": "Gives Georgie his first sales job; his marriage to Brenda stays cool.",
-   "role": "Georgie's first employer and a picture of quiet, stagnant marriage.",
+   "background": "Brenda's husband, the neighbour who runs a garage.",
+   "arc": "Hires Georgie at his garage and bonds with George over being bossed around by their wives. He and Brenda divorce in season 4 and he later moves away.",
+   "role": "Georgie's first employer and George's fellow henpecked husband.",
    "development": "Passive and routine-bound after years of the same work.",
-   "actorWiki": null
+   "actorWiki": "Billy_Gardell"
   },
   {
    "id": "peg",
    "name": "Peg",
    "group": "Church",
    "seasons": [
+    1,
     2,
     3,
     4,
     5,
-    6,
     7
    ],
    "mbti": "ESFJ",
@@ -509,15 +507,15 @@
    "flags": [
     "faith"
    ],
-   "background": "A member of Mary's church social circle.",
-   "arc": "One of the church ladies who move through Mary's life and gossip.",
-   "role": "The voice of the church community's judgment.",
+   "background": "Pastor Jeff's chain-smoking church secretary.",
+   "arc": "Runs the church office from behind a haze of cigarette smoke; works alongside Mary once she joins the church staff.",
+   "role": "The church office's dry, unimpressed realist.",
    "development": "Her social life is built around church norms.",
    "actorWiki": "Nancy_Linehan_Charles"
   },
   {
    "id": "petersen",
-   "name": "Principal Petersen",
+   "name": "Principal Tom Petersen",
    "group": "School",
    "seasons": [
     1,
@@ -539,7 +537,7 @@
    "arc": "Tries to manage Sheldon (and George) with rules and memos, often unsuccessfully.",
    "role": "An institution trying to fit Sheldon into a box.",
    "development": "A career in bureaucracy made him cautious and rule-bound.",
-   "actorWiki": "Brian_Stepanek"
+   "actorWiki": "Rex_Linn"
   },
   {
    "id": "macelroy",
@@ -548,8 +546,7 @@
    "seasons": [
     1,
     2,
-    3,
-    4
+    3
    ],
    "mbti": "ISTJ",
    "axes": {
@@ -569,12 +566,15 @@
    "development": "Decades of teaching in a small town turned idealism into dry pragmatism."
   },
   {
-   "id": "gilford",
-   "name": "Mr. Gilford",
+   "id": "lundy",
+   "name": "Gene Lundy",
    "group": "School",
    "seasons": [
     1,
-    2
+    2,
+    3,
+    4,
+    5
    ],
    "mbti": "ENFP",
    "axes": {
@@ -589,13 +589,13 @@
    ],
    "actorWiki": "Jason_Alexander",
    "background": "Medford High's theatrical drama teacher.",
-   "arc": "Clashes with Sheldon over the logic of acting and tries to coax him into self-expression.",
+   "arc": "Tries to coax Sheldon into the logic-free world of acting and hosts the school haunted house.",
    "role": "Shows Sheldon a world where feelings matter more than facts.",
    "development": "Frustrated performer whose flair fills a small stage."
   },
   {
    "id": "wilkins",
-   "name": "Coach Wilkins",
+   "name": "Coach Wayne Wilkins",
    "group": "School",
    "seasons": [
     1,
@@ -616,10 +616,10 @@
     "humor",
     "family_loyalty"
    ],
-   "actorWiki": "Rex_Linn",
-   "background": "George's gruff assistant coach and friend.",
-   "arc": "Backs George through job fights and the bar years; a constant presence in the locker-room scenes.",
-   "role": "George's ally outside the house.",
+   "actorWiki": null,
+   "background": "George's assistant coach and Medford High's P.E. teacher.",
+   "arc": "Works under George for years and eventually steps up to head coach; his own marriage falls apart when his wife Darlene is revealed to be cheating.",
+   "role": "George's ally and sounding board at work.",
    "development": "A lifetime in football made him blunt and loyal."
   },
   {
@@ -627,8 +627,8 @@
    "name": "Veronica Duncan",
    "group": "School",
    "seasons": [
-    3,
-    4
+    2,
+    3
    ],
    "mbti": "ISFJ",
    "axes": {
@@ -643,9 +643,429 @@
    ],
    "actorWiki": "Isabel_May",
    "background": "A girl from Medford High who turns to the church after a rough patch.",
-   "arc": "Joins Mary's Bible study, lives with the Coopers for a while, and becomes Georgie's girlfriend before they part.",
+   "arc": "Georgie's first love. After a visit to a church 'Hell House' she becomes devoutly Christian, joins Mary's circle and briefly lives with the Coopers, which ends things with Georgie.",
    "role": "Draws Georgie toward church and tests Mary's ideals of charity.",
    "development": "Her faith is a fresh start after earlier mistakes."
+  },
+  {
+   "id": "jim",
+   "name": "Jim McAllister",
+   "group": "McAllister family",
+   "seasons": [
+    6,
+    7
+   ],
+   "mbti": "ESFP",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": 0.55,
+    "jp": 0.55
+   },
+   "flags": [
+    "humor",
+    "family_loyalty"
+   ],
+   "actorWiki": "Will_Sasso",
+   "background": "Mandy's easygoing father; owns a tire and auto service shop.",
+   "arc": "Warms to Georgie despite the age gap and the surprise baby, and gives him work at the shop that Georgie eventually takes over.",
+   "role": "Georgie's second father figure; the relaxed counterweight to his wife Audrey.",
+   "development": "A lifetime of running a small, steady business made him content and conflict-averse."
+  },
+  {
+   "id": "audrey",
+   "name": "Audrey McAllister",
+   "group": "McAllister family",
+   "seasons": [
+    6,
+    7
+   ],
+   "mbti": "ESTJ",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": -0.55
+   },
+   "flags": [
+    "family_loyalty",
+    "insecurity"
+   ],
+   "actorWiki": "Rachel_Bay_Jones",
+   "background": "Mandy's controlling mother.",
+   "arc": "Disapproves of Georgie and clashes with Mary over who will raise CeeCee and how.",
+   "role": "Mirrors Mary: two protective mothers competing over one grandchild.",
+   "development": "Her need for control comes from watching her daughter make choices she feared."
+  },
+  {
+   "id": "connor",
+   "name": "Connor McAllister",
+   "group": "McAllister family",
+   "seasons": [
+    6
+   ],
+   "mbti": "INFP",
+   "axes": {
+    "ei": -0.55,
+    "sn": 0.55,
+    "tf": 0.55,
+    "jp": 0.55
+   },
+   "flags": [
+    "loneliness"
+   ],
+   "actorWiki": null,
+   "background": "Mandy's younger brother, an introverted musician.",
+   "arc": "Appears around the McAllister family gatherings, quiet next to his louder relatives.",
+   "role": "The quiet one in a loud family.",
+   "development": "Introversion and an artistic streak."
+  },
+  {
+   "id": "ceecee",
+   "name": "CeeCee Cooper",
+   "group": "McAllister family",
+   "seasons": [
+    6,
+    7
+   ],
+   "mbti": "ESFP",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": 0.55,
+    "jp": 0.55
+   },
+   "flags": [
+    "family_loyalty"
+   ],
+   "actorWiki": null,
+   "background": "Constance 'CeeCee', daughter of Georgie and Mandy, named after Meemaw.",
+   "arc": "Born in season 6; her arrival forces Georgie to grow up and binds the Coopers and McAllisters together.",
+   "role": "The bridge between two families.",
+   "development": "A baby: her \"type\" is a placeholder for what she brings out in others."
+  },
+  {
+   "id": "pastor_rob",
+   "name": "Pastor Rob",
+   "group": "Church",
+   "seasons": [
+    5,
+    6
+   ],
+   "mbti": "ENFP",
+   "axes": {
+    "ei": 0.55,
+    "sn": 0.55,
+    "tf": 0.55,
+    "jp": 0.55
+   },
+   "flags": [
+    "faith",
+    "humor"
+   ],
+   "actorWiki": "Dan_Byrd",
+   "background": "A young, unconventional pastor hired by Pastor Jeff to teach Sunday school.",
+   "arc": "Brings a fresh style to the church; he and Mary develop a mutual attraction that unsettles George and strains the Cooper marriage.",
+   "role": "A temptation for Mary that mirrors George and Brenda.",
+   "development": "His easy charm and openness come from a more modern take on faith."
+  },
+  {
+   "id": "robin",
+   "name": "Officer Robin",
+   "group": "Church",
+   "seasons": [
+    2,
+    3,
+    7
+   ],
+   "mbti": "ESTJ",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": -0.55
+   },
+   "flags": [
+    "humor"
+   ],
+   "actorWiki": null,
+   "background": "A Medford police officer.",
+   "arc": "Pulls Pastor Jeff over for running a red light, lets him off the ticket, and ends up as his second wife.",
+   "role": "Pastor Jeff's wife; a no-nonsense link between church and law.",
+   "development": "Police work made her direct and practical."
+  },
+  {
+   "id": "linda_swanson",
+   "name": "Linda Swanson",
+   "group": "Swanson family",
+   "seasons": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "mbti": "ESTJ",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": -0.55
+   },
+   "flags": [
+    "ambition"
+   ],
+   "actorWiki": "Andrea_Anders",
+   "background": "Paige's mother, who pushes her prodigy daughter hard.",
+   "arc": "Bonds with Mary as fellow mothers of prodigies, then goes through a divorce that sends Paige off the rails.",
+   "role": "Shows the cost of raising a genius in a broken home.",
+   "development": "Ambition for her daughter grew from her own unfulfilled hopes."
+  },
+  {
+   "id": "barry_swanson",
+   "name": "Barry Swanson",
+   "group": "Swanson family",
+   "seasons": [
+    2,
+    4
+   ],
+   "mbti": "ISTJ",
+   "axes": {
+    "ei": -0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": -0.55
+   },
+   "flags": [],
+   "actorWiki": "Josh_Cooke",
+   "background": "Paige's father.",
+   "arc": "Divorces Linda, leaving Paige caught between them.",
+   "role": "The absent half of the Swanson split.",
+   "development": "Reserved and distant."
+  },
+  {
+   "id": "erica_swanson",
+   "name": "Erica Swanson",
+   "group": "Swanson family",
+   "seasons": [
+    3,
+    4
+   ],
+   "mbti": "ESFP",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": 0.55,
+    "jp": 0.55
+   },
+   "flags": [
+    "loneliness",
+    "humor"
+   ],
+   "actorWiki": "Ella_Anderson",
+   "background": "Paige's sister.",
+   "arc": "Bonds with Missy and Georgie over the shared experience of living in a prodigy sibling's shadow.",
+   "role": "Mirror of Missy: the overlooked sibling.",
+   "development": "Being ignored taught her to bond with others who know the feeling."
+  },
+  {
+   "id": "ingram",
+   "name": "Evelyn Ingram",
+   "group": "School",
+   "seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "mbti": "ESTJ",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": -0.55
+   },
+   "flags": [
+    "humor"
+   ],
+   "actorWiki": "Danielle_Pinnock",
+   "background": "Medford High's math teacher.",
+   "arc": "Has to teach a class where a nine-year-old knows more math than she does, and handles it with dry humour.",
+   "role": "One of the teachers who has to adjust to Sheldon.",
+   "development": "Experience made her unflappable."
+  },
+  {
+   "id": "givens",
+   "name": "Hubert Givens",
+   "group": "School",
+   "seasons": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "mbti": "ISTJ",
+   "axes": {
+    "ei": -0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": -0.55
+   },
+   "flags": [
+    "intellect",
+    "loneliness"
+   ],
+   "actorWiki": "Brian_Stepanek",
+   "background": "Medford High's science teacher.",
+   "arc": "Has to keep up with Sheldon in science class; uses his college connection to NASA engineer Dr. Hodges to help Sheldon.",
+   "role": "The teacher whose subject is closest to Sheldon's own.",
+   "development": "A quiet academic who never quite left his own school days behind."
+  },
+  {
+   "id": "hutchins",
+   "name": "Sheryl Hutchins",
+   "group": "School",
+   "seasons": [
+    1,
+    2,
+    3
+   ],
+   "mbti": "ISFJ",
+   "axes": {
+    "ei": -0.55,
+    "sn": -0.55,
+    "tf": 0.55,
+    "jp": -0.55
+   },
+   "flags": [
+    "intellect"
+   ],
+   "actorWiki": "Sarah_Baker",
+   "background": "Medford High's librarian.",
+   "arc": "Keeps the library — one of Sheldon's refuges at school — running.",
+   "role": "Guardian of the one quiet place in the school.",
+   "development": "Order and quiet are her natural habitat."
+  },
+  {
+   "id": "hagemeyer",
+   "name": "President Linda Hagemeyer",
+   "group": "Academia",
+   "seasons": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "mbti": "ENTJ",
+   "axes": {
+    "ei": 0.55,
+    "sn": 0.55,
+    "tf": -0.55,
+    "jp": -0.55
+   },
+   "flags": [
+    "ambition"
+   ],
+   "actorWiki": "Wendie_Malick",
+   "background": "President of East Texas Tech.",
+   "arc": "Sees Sheldon as an asset for the university's reputation and funding, and has to manage Sturgis, Linkletter and the boy genius they share.",
+   "role": "Institutional ambition: Sheldon as a trophy.",
+   "development": "Running a university made her strategic and image-conscious."
+  },
+  {
+   "id": "june",
+   "name": "June Ballard",
+   "group": "Extended",
+   "seasons": [
+    3,
+    4,
+    5,
+    7
+   ],
+   "mbti": "ESTP",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": 0.55
+   },
+   "flags": [
+    "humor"
+   ],
+   "actorWiki": "Reba_McEntire",
+   "background": "Dale's ex-wife, a hairdresser.",
+   "arc": "Becomes a friend of Meemaw despite their shared history with Dale.",
+   "role": "A sardonic window into Dale's past.",
+   "development": "Life after divorce made her blunt and funny about it."
+  },
+  {
+   "id": "jana",
+   "name": "Jana Owens",
+   "group": "School",
+   "seasons": [
+    3,
+    4,
+    5
+   ],
+   "mbti": "ISFJ",
+   "axes": {
+    "ei": -0.55,
+    "sn": -0.55,
+    "tf": 0.55,
+    "jp": -0.55
+   },
+   "flags": [],
+   "actorWiki": null,
+   "background": "Georgie's girlfriend after Veronica.",
+   "arc": "They split up after Georgie drops out of school.",
+   "role": "Georgie's last high-school relationship.",
+   "development": "—"
+  },
+  {
+   "id": "marcus",
+   "name": "Marcus Larson",
+   "group": "School",
+   "seasons": [
+    3,
+    4
+   ],
+   "mbti": "ESFP",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": 0.55,
+    "jp": 0.55
+   },
+   "flags": [],
+   "actorWiki": null,
+   "background": "Missy's boyfriend.",
+   "arc": "Missy's first proper boyfriend — something George finds hard to take.",
+   "role": "Missy growing up.",
+   "development": "—"
+  },
+  {
+   "id": "bobbi",
+   "name": "Bobbi Sparks",
+   "group": "Neighbours",
+   "seasons": [
+    2,
+    3,
+    4
+   ],
+   "mbti": "ESTP",
+   "axes": {
+    "ei": 0.55,
+    "sn": -0.55,
+    "tf": -0.55,
+    "jp": 0.55
+   },
+   "flags": [
+    "rebellion"
+   ],
+   "actorWiki": null,
+   "background": "Billy's little sister.",
+   "arc": "Torments Sheldon whenever she gets the chance.",
+   "role": "A small agent of chaos next door.",
+   "development": "—"
   }
  ],
  "relationships": [
@@ -914,13 +1334,13 @@
    "base": 0.3
   },
   {
-   "a": "gilford",
+   "a": "lundy",
    "b": "sheldon",
    "kind": "mentor",
    "base": 0.1
   },
   {
-   "a": "gilford",
+   "a": "lundy",
    "b": "petersen",
    "kind": "friend",
    "base": 0.2
@@ -954,6 +1374,240 @@
    "b": "missy",
    "kind": "rival",
    "base": -0.2
+  },
+  {
+   "a": "jim",
+   "b": "mandy",
+   "kind": "family",
+   "base": 0.6
+  },
+  {
+   "a": "audrey",
+   "b": "mandy",
+   "kind": "family",
+   "base": 0.1
+  },
+  {
+   "a": "jim",
+   "b": "audrey",
+   "kind": "romance",
+   "base": 0.4
+  },
+  {
+   "a": "jim",
+   "b": "georgie",
+   "kind": "mentor",
+   "base": 0.5
+  },
+  {
+   "a": "audrey",
+   "b": "georgie",
+   "kind": "rival",
+   "base": -0.4
+  },
+  {
+   "a": "audrey",
+   "b": "mary",
+   "kind": "rival",
+   "base": -0.5
+  },
+  {
+   "a": "connor",
+   "b": "mandy",
+   "kind": "family",
+   "base": 0.4
+  },
+  {
+   "a": "ceecee",
+   "b": "georgie",
+   "kind": "family",
+   "base": 0.9
+  },
+  {
+   "a": "ceecee",
+   "b": "mandy",
+   "kind": "family",
+   "base": 0.9
+  },
+  {
+   "a": "ceecee",
+   "b": "mary",
+   "kind": "family",
+   "base": 0.7
+  },
+  {
+   "a": "pastor_rob",
+   "b": "mary",
+   "kind": "romance",
+   "base": 0.4
+  },
+  {
+   "a": "pastor_rob",
+   "b": "george_sr",
+   "kind": "rival",
+   "base": -0.5
+  },
+  {
+   "a": "pastor_rob",
+   "b": "pastor_jeff",
+   "kind": "mentor",
+   "base": 0.3
+  },
+  {
+   "a": "robin",
+   "b": "pastor_jeff",
+   "kind": "romance",
+   "base": 0.6
+  },
+  {
+   "a": "linda_swanson",
+   "b": "paige",
+   "kind": "family",
+   "base": 0.2
+  },
+  {
+   "a": "barry_swanson",
+   "b": "paige",
+   "kind": "family",
+   "base": 0.1
+  },
+  {
+   "a": "linda_swanson",
+   "b": "barry_swanson",
+   "kind": "romance",
+   "base": -0.5
+  },
+  {
+   "a": "erica_swanson",
+   "b": "paige",
+   "kind": "family",
+   "base": 0.1
+  },
+  {
+   "a": "erica_swanson",
+   "b": "missy",
+   "kind": "friend",
+   "base": 0.5
+  },
+  {
+   "a": "erica_swanson",
+   "b": "georgie",
+   "kind": "friend",
+   "base": 0.3
+  },
+  {
+   "a": "linda_swanson",
+   "b": "mary",
+   "kind": "friend",
+   "base": 0.3
+  },
+  {
+   "a": "ingram",
+   "b": "sheldon",
+   "kind": "mentor",
+   "base": 0
+  },
+  {
+   "a": "givens",
+   "b": "sheldon",
+   "kind": "mentor",
+   "base": 0.3
+  },
+  {
+   "a": "hutchins",
+   "b": "sheldon",
+   "kind": "friend",
+   "base": 0.3
+  },
+  {
+   "a": "ingram",
+   "b": "petersen",
+   "kind": "friend",
+   "base": 0.2
+  },
+  {
+   "a": "givens",
+   "b": "petersen",
+   "kind": "friend",
+   "base": 0.2
+  },
+  {
+   "a": "hagemeyer",
+   "b": "sheldon",
+   "kind": "mentor",
+   "base": 0.2
+  },
+  {
+   "a": "hagemeyer",
+   "b": "sturgis",
+   "kind": "mentor",
+   "base": 0.1
+  },
+  {
+   "a": "hagemeyer",
+   "b": "linkletter",
+   "kind": "mentor",
+   "base": 0.2
+  },
+  {
+   "a": "june",
+   "b": "dale",
+   "kind": "romance",
+   "base": -0.2
+  },
+  {
+   "a": "june",
+   "b": "meemaw",
+   "kind": "friend",
+   "base": 0.4
+  },
+  {
+   "a": "jana",
+   "b": "georgie",
+   "kind": "romance",
+   "base": 0.3
+  },
+  {
+   "a": "marcus",
+   "b": "missy",
+   "kind": "romance",
+   "base": 0.4
+  },
+  {
+   "a": "marcus",
+   "b": "george_sr",
+   "kind": "rival",
+   "base": -0.2
+  },
+  {
+   "a": "bobbi",
+   "b": "sheldon",
+   "kind": "rival",
+   "base": -0.5
+  },
+  {
+   "a": "bobbi",
+   "b": "brenda",
+   "kind": "family",
+   "base": 0.4
+  },
+  {
+   "a": "bobbi",
+   "b": "billy",
+   "kind": "family",
+   "base": 0.2
+  },
+  {
+   "a": "dale",
+   "b": "georgie",
+   "kind": "mentor",
+   "base": 0.3
+  },
+  {
+   "a": "dale",
+   "b": "missy",
+   "kind": "mentor",
+   "base": 0.4
   }
  ]
 }
