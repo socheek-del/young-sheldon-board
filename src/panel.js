@@ -8,11 +8,12 @@ const panel = () => document.getElementById('panel');
 
 export function renderDossier() {
   const c = charById(store.selected);
+  panel().classList.toggle('open', !!c);
   if (!c) { panel().innerHTML = `<p class="hint">Click a suspect card to open their dossier and edit their traits.</p>`; return; }
   const canon = store.canon.characters.find((x) => x.id === c.id);
   const rels = store.data.relationships.map((r, i) => ({ r, i })).filter(({ r }) => r.a === c.id || r.b === c.id);
   const src = imgFor(c);
-  panel().innerHTML = `<div class="dossier">
+  panel().innerHTML = `<button class="btn" id="closePanel">Close ✕</button><div class="dossier">
     ${src ? `<img class="hero" src="${src}" alt="">` : ''}
     <h2>${esc(c.name)}</h2><div class="sub">${esc(c.group)} · Seasons ${c.seasons[0]}–${c.seasons.at(-1)} · <b id="mbti">${c.mbti}</b>${canon && canon.mbti !== c.mbti ? ` <span class="down">(canon ${canon.mbti})</span>` : ''}</div>
     <h3>Background <small>(editable)</small></h3><p contenteditable data-f="background">${esc(c.background)}</p>
@@ -32,6 +33,8 @@ export function renderDossier() {
     <p style="margin-top:14px"><button class="btn" id="reset">Reset everything to canon</button></p>
   </div>`;
   const p = panel();
+  p.querySelector('#closePanel').addEventListener('click', () => { store.selected = null; renderDossier(); changed(); });
+  p.scrollTop = 0;
   p.querySelectorAll('[data-ax]').forEach((el) => el.addEventListener('input', () => {
     c.axes[el.dataset.ax] = +el.value; el.nextElementSibling.nextElementSibling.textContent = (+el.value).toFixed(2);
     c.mbti = axesToType(c.axes); p.querySelector('#mbti').textContent = c.mbti; changed();

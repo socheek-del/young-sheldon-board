@@ -76,6 +76,13 @@
    "status": "done",
    "evidence": "39 characters / 90 relationships; tests pass; browser check",
    "testedAt": "2026-12-15"
+  },
+  {
+   "id": "F12",
+   "name": "Mobile layout: wrapped header, scrollable tabs, bottom-sheet dossier, responsive charts, touch zoom",
+   "status": "done",
+   "evidence": "Browser at 375x812: board, dossier sheet open/close, timeline and charts fit width",
+   "testedAt": "2026-12-15"
   }
  ]
 }

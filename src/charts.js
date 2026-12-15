@@ -30,10 +30,10 @@ function heatmap(el, dyn) {
 
 function centrality(el, dyn) {
   const rows = Object.entries(dyn.centrality).sort((a, b) => b[1] - a[1]);
-  const w = 520, bh = 18, m = 110;
+  const w = 520, bh = 18, m = 150;
   const x = d3.scaleLinear([0, d3.max(rows, (r) => r[1])], [0, w - m - 40]);
   const svg = block(el, 'Social influence', 'Weighted degree: sum of |affinity| over all ties. Who the plot revolves around.')
-    .append('svg').attr('class', 'chart').attr('width', w).attr('height', rows.length * bh + 10);
+    .append('svg').attr('class', 'chart fluid').attr('viewBox', `0 0 ${w} ${rows.length * bh + 10}`).style('--mw', w + 'px');
   rows.forEach(([id, v], i) => {
     svg.append('text').attr('x', m - 8).attr('y', i * bh + 13).attr('text-anchor', 'end').text(charById(id).name);
     svg.append('rect').attr('x', m).attr('y', i * bh + 3).attr('height', bh - 6).attr('width', x(v)).attr('rx', 2).attr('fill', '#7d8a9c');
@@ -46,7 +46,7 @@ function mbtiDist(el) {
   const w = 520, rh = 46, m = 80;
   const x = d3.scaleLinear([-1, 1], [m, w - m]);
   const svg = block(el, 'Personality spread', 'Every character placed on each MBTI axis. Hover a dot for the name; edits move the dots.')
-    .append('svg').attr('class', 'chart').attr('width', w).attr('height', ax.length * rh + 10);
+    .append('svg').attr('class', 'chart fluid').attr('viewBox', `0 0 ${w} ${ax.length * rh + 10}`).style('--mw', w + 'px');
   ax.forEach(([k, lo, hi], i) => {
     const y = i * rh + 22;
     svg.append('line').attr('x1', m).attr('x2', w - m).attr('y1', y).attr('y2', y).attr('stroke', '#444d59');

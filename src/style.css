@@ -36,3 +36,30 @@ h2.vt{font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu
 table.diff{border-collapse:collapse;font-size:12px}table.diff td,table.diff th{padding:5px 12px;border-bottom:1px solid #333b46;text-align:left;font-variant-numeric:tabular-nums}
 .up{color:#7fae9c}.down{color:#c4646b}
 .view.scroll>*{flex-shrink:0}
+
+/* ---------- mobile ---------- */
+#closePanel{display:none}
+@media (max-width: 760px){
+  body{height:100dvh}
+  header{flex-wrap:wrap;gap:6px;padding:8px 10px}
+  h1{font-size:12px}
+  #metrics{order:3;width:100%;font-size:11px}
+  nav{order:2;width:100%;overflow-x:auto;scrollbar-width:none}
+  nav button{flex:0 0 auto;padding:8px 12px;font-size:13px}
+  main{position:relative}
+  .view.scroll{padding:14px 12px}
+  .season{grid-template-columns:1fr;gap:6px}
+  .note{max-width:none;flex:1 1 140px}
+  table.diff{display:block;overflow-x:auto;white-space:nowrap}
+  #panel{position:absolute;left:0;right:0;bottom:0;width:auto;max-height:72%;background:var(--bg);
+    border-left:0;border-top:1px solid #444d59;border-radius:12px 12px 0 0;box-shadow:0 -8px 24px #0008;
+    transform:translateY(105%);transition:transform .25s ease;z-index:5;padding:14px 14px 28px}
+  #panel:not(.open){visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
+  #panel.open{transform:none}
+  #closePanel{display:block;position:sticky;top:0;margin:-4px 0 6px auto;float:right;z-index:1}
+  .edit input[type=range]{height:28px}
+  .edit label,.rel{gap:8px}
+  .flags label{padding:4px 0;font-size:13px}
+  #fitbtn{bottom:16px!important}
+}
+.chart.fluid{width:100%;height:auto;max-width:var(--mw)}

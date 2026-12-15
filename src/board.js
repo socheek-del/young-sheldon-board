@@ -17,7 +17,7 @@ export function initBoard(select) {
   const { clientWidth: W, clientHeight: H } = svg.node();
   nodes = store.data.characters.map((c) => ({ id: c.id }));
   [1500, 3500, 6000].forEach((t) => setTimeout(() => { if (!fitted) fit(); }, t));
-  svg.on('wheel.userzoom mousedown.userzoom', () => { fitted = true; });
+  svg.on('wheel.userzoom mousedown.userzoom touchstart.userzoom', () => { fitted = true; });
   sim = d3.forceSimulation(nodes).force('charge', d3.forceManyBody().strength(-1400))
     .force('center', d3.forceCenter(W / 2, H / 2)).force('collide', d3.forceCollide(78).strength(1).iterations(3))
     .force('x', d3.forceX(W / 2).strength(0.03)).force('y', d3.forceY(H / 2).strength(0.05));

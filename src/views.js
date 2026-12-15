@@ -8,7 +8,7 @@ export function renderTimeline() {
   el.innerHTML = `<div><h2 class="vt">Household tension by season</h2><p class="hint" style="margin:0">Tension among the Coopers, using only the characters present that season plus the shock of key plot events. Dashed line = canon; solid = your edits.</p></div>`;
   const w = 760, h = 260, m = { l: 40, r: 20, t: 16, b: 30 };
   const x = d3.scalePoint(t.map((d) => d.n), [m.l, w - m.r]).padding(0.3), y = d3.scaleLinear([0, 1], [h - m.b, m.t]);
-  const svg = d3.select(el).append('svg').attr('class', 'chart').attr('width', w).attr('height', h);
+  const svg = d3.select(el).append('svg').attr('class', 'chart fluid').attr('viewBox', `0 0 ${w} ${h}`).style('--mw', w + 'px');
   svg.append('g').attr('class', 'ax').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickFormat((n) => 'S' + n));
   svg.append('g').attr('class', 'ax').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format('.0%')));
   const line = d3.line().x((d) => x(d.n)).y((d) => y(d.tension)).curve(d3.curveMonotoneX);

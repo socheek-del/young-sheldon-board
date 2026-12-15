@@ -21,3 +21,6 @@ Read this at session start; append before handoff.
   librarian Hutchins, President Hagemeyer, June, Jana, Marcus, Bobbi. 39 chars / 90 relationships.
 - Board: stronger collision, repeated auto-fit + Fit button.
 - Unverified: "corrupt officer" not found in sources read; Octavia Spencer / Bill Fagerbakke roles only seen in summarized text, not added.
+
+## Session 4 — 2026-12-15
+- Done: F12 mobile layout. Deploy rule added to AGENTS.md (user asked: always deploy).
