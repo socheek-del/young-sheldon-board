@@ -1,0 +1,11 @@
+{ "features": [
+  {"id":"F01","name":"Character dataset: all 2+ appearance characters with background, arc, role, MBTI axes, development notes, relationships","status":"done","evidence":"tests/data.test.js validates schema + relationship endpoints","testedAt":"2026-12-15"},
+  {"id":"F02","name":"Pure dynamics engine (compatibility, effective affinity, tension, factions, centrality)","status":"done","evidence":"tests/model.test.js","testedAt":"2026-12-15"},
+  {"id":"F03","name":"Detective case board: D3 force graph, index cards, red string colored by affinity, click to open dossier","status":"done","evidence":"manual: npm start, board renders, card click opens dossier","testedAt":"2026-12-15"},
+  {"id":"F04","name":"What-if lab: MBTI axis sliders, backstory flag toggles, relationship weight sliders; live recompute; localStorage; reset to canon","status":"todo","evidence":"","testedAt":""},
+  {"id":"F05","name":"Charts: affinity heat-map, MBTI distribution, centrality ranking","status":"todo","evidence":"","testedAt":""},
+  {"id":"F06","name":"Season timeline: per-season tension curve and key plot events pinned as evidence notes","status":"todo","evidence":"","testedAt":""},
+  {"id":"F07","name":"Storyline summary view: season-by-season case file narrative","status":"todo","evidence":"","testedAt":""},
+  {"id":"F08","name":"Diff view: canon vs. edited — which relationships/factions changed and why","status":"todo","evidence":"","testedAt":""},
+  {"id":"F09","name":"Expand dataset to minor recurring characters (teachers, church members, classmates)","status":"todo","evidence":"","testedAt":""}
+]}
